@@ -1,5 +1,5 @@
-Home
-Features
-Downloads
-Screens
-Architecture
+* Home
+* Features
+* Downloads
+* Screens
+* Architecture
